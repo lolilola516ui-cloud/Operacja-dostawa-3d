@@ -1,0 +1,27 @@
+<svg width="400" height="100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="signGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0e0e0;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Sign background -->
+  <rect x="10" y="10" width="380" height="80" rx="15" ry="15" 
+        fill="url(#signGradient)" stroke="#cccccc" stroke-width="2" filter="url(#shadow)"/>
+  
+  <!-- Main text -->
+  <text x="200" y="45" font-family="Arial, sans-serif" font-size="24" font-weight="bold" 
+        text-anchor="middle" fill="#2c3e50">SKLEP SPOŻYWCZY</text>
+  
+  <!-- Subtitle -->
+  <text x="200" y="70" font-family="Arial, sans-serif" font-size="14" 
+        text-anchor="middle" fill="#7f8c8d">Operacja Dostawa 3D</text>
+  
+  <!-- Decorative elements -->
+  <circle cx="50" cy="50" r="8" fill="#4CAF50"/>
+  <circle cx="350" cy="50" r="8" fill="#4CAF50"/>
+</svg>

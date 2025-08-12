@@ -1,0 +1,39 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="brickPattern" x="0" y="0" width="60" height="30" patternUnits="userSpaceOnUse">
+      <!-- First row of bricks -->
+      <rect x="0" y="0" width="28" height="14" fill="#CD5C5C" stroke="#8B0000" stroke-width="0.5"/>
+      <rect x="30" y="0" width="28" height="14" fill="#DC143C" stroke="#8B0000" stroke-width="0.5"/>
+      
+      <!-- Second row of bricks (offset) -->
+      <rect x="-15" y="15" width="28" height="14" fill="#B22222" stroke="#8B0000" stroke-width="0.5"/>
+      <rect x="15" y="15" width="28" height="14" fill="#CD5C5C" stroke="#8B0000" stroke-width="0.5"/>
+      <rect x="45" y="15" width="28" height="14" fill="#DC143C" stroke="#8B0000" stroke-width="0.5"/>
+    </pattern>
+    
+    <filter id="brickShadow">
+      <feDropShadow dx="1" dy="1" stdDeviation="1" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  
+  <!-- Base brick pattern -->
+  <rect width="200" height="200" fill="url(#brickPattern)" filter="url(#brickShadow)"/>
+  
+  <!-- Mortar lines -->
+  <defs>
+    <pattern id="mortarLines" x="0" y="0" width="60" height="30" patternUnits="userSpaceOnUse">
+      <!-- Horizontal mortar -->
+      <line x1="0" y1="14.5" x2="60" y2="14.5" stroke="#D3D3D3" stroke-width="1"/>
+      <line x1="0" y1="29.5" x2="60" y2="29.5" stroke="#D3D3D3" stroke-width="1"/>
+      
+      <!-- Vertical mortar -->
+      <line x1="29" y1="0" x2="29" y2="14" stroke="#D3D3D3" stroke-width="1"/>
+      <line x1="59" y1="0" x2="59" y2="14" stroke="#D3D3D3" stroke-width="1"/>
+      <line x1="14" y1="15" x2="14" y2="29" stroke="#D3D3D3" stroke-width="1"/>
+      <line x1="44" y1="15" x2="44" y2="29" stroke="#D3D3D3" stroke-width="1"/>
+    </pattern>
+  </defs>
+  
+  <!-- Mortar overlay -->
+  <rect width="200" height="200" fill="url(#mortarLines)" opacity="0.8"/>
+</svg>
